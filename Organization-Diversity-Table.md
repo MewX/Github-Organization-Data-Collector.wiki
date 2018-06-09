@@ -1,5 +1,5 @@
 
-noLang | noOrg
+number of languages | number of organizations
 -- | --
 1 | 2
 2 | 10
