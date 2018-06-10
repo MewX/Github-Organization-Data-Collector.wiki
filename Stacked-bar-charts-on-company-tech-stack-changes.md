@@ -1,0 +1,8 @@
+![case-apache](https://user-images.githubusercontent.com/5752560/41199672-1623c2d2-6cd5-11e8-8ccc-0aa9821259e8.png)
+![case-kitware](https://user-images.githubusercontent.com/5752560/41199673-1652f2c8-6cd5-11e8-91cd-90eb0ca37cb1.png)
+![case-mono](https://user-images.githubusercontent.com/5752560/41199674-1680919c-6cd5-11e8-8543-39abda46714d.png)
+![case-rails](https://user-images.githubusercontent.com/5752560/41199675-16ac4b2a-6cd5-11e8-89ad-6b98f5781997.png)
+![case-ruby-github](https://user-images.githubusercontent.com/5752560/41199676-16da0bd2-6cd5-11e8-8e8e-b90460854c62.png)
+![case-ruby-puppetlabs](https://user-images.githubusercontent.com/5752560/41199677-17073bd4-6cd5-11e8-98f4-92f5621f9a57.png)
+![case-ruby-ruby](https://user-images.githubusercontent.com/5752560/41199678-1732fdd2-6cd5-11e8-97eb-2166ec61a9f9.png)
+![case-thoughtbot](https://user-images.githubusercontent.com/5752560/41199679-17600444-6cd5-11e8-898c-887672355393.png)
